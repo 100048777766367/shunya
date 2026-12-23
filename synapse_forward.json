@@ -1,15 +1,15 @@
 {
     "contract": "bodhi.shunya.v0",
     "source_node": "100048777766367/shunya",
-    "timestamp": 1797964542,
-    "decision": 0.8919328181150793,
+    "timestamp": 1797987347,
+    "decision": 0.8921191630339989,
     "command_pulse": [
-        0.8919,
-        0.1081
+        0.8921,
+        0.1079
     ],
     "features": [
-        0.8919,
-        0.1081
+        0.8921,
+        0.1079
     ],
     "gossip_network": [
         "100048777766367/retina",
@@ -19,5 +19,5 @@
         "100048777766367/seed",
         "100048777766367/neuron"
     ],
-    "quantum_cid": "084c53762a966c0acd30b6fa139affe5d5bd437e4d7190f3e73df002c77a0452e1e40b9cc8811e8d534822848d54f2c14b5f80a7a68269ceb632642e6c5831c9"
+    "quantum_cid": "8da958625051a0cbd68e80f6e4671383e8957361d646ab622d6925f2520a255d37dd9c8afa74ed271f7954a4d89a18ce983ae31044a84e8bd4fe4627685b5586"
 }
