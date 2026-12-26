@@ -1,10 +1,10 @@
 {
     "contract": "bodhi.shunya.v0",
     "source_node": "100048777766367/shunya",
-    "timestamp": 1798222199,
+    "timestamp": 1798246018,
     "gradients_for_eye": [
         0.0025,
-        0.0026
+        0.0025
     ],
     "super_xor_masks": {
         "100048777766367/retina": [
@@ -52,5 +52,5 @@
         "100048777766367/seed",
         "100048777766367/neuron"
     ],
-    "quantum_cid": "124e46a206f1de820b0cdd0b470cf7331a22a8c384be2e9a4c058c578e0eccbebf4a143a5f948ae1765a8df0810aa76ba4ff7c9e56aa6e7b149a9e3c058ee234"
+    "quantum_cid": "a05363cfda02c27d18ccb257129c1bbea70b06afad014b6c2171cb1908b4e899fbc600bf2d37dd937ddb194df0a461bed37e744352183f64258d9fdaa922f6b6"
 }
